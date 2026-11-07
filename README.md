@@ -96,11 +96,10 @@ I build fast, modern, and user-friendly mobile apps. Always exploring new tech, 
 <br />
 <div>
   <img align="center" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=t8rin&layout=compact&theme=codeSTACKr&bg_color=061821&icon_color=40edab&title_color=42a4f4" width="38%" />
-  <img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=T8RIN&theme=codeSTACKr&bg_color=061821&icon_color=40edab&title_color=42a4f4&hide_border=true&radius=16&line=42a4f4&point=40edab&area_color=40edab&color=40edab" width="59%" />
+    <img align="center" src="https://github-act-graph.rodriaum.com/graph?username=T8RIN&theme=codeSTACKr&bg_color=061821&icon_color=40edab&title_color=42a4f4&hide_border=true&radius=16&line=42a4f4&point=40edab&area_color=40edab&color=40edab" width="59%" />
 </div>
 <br />
-<img align="center" src="https://github-profile-trophy-tawny.vercel.app/?username=T8RIN&no-frame=true&column=6&theme=algolia" width="97.5%" />
-
+<img align="center" src="https://trophy.ryglcloud.net/?username=T8RIN&no-frame=true&column=6&theme=algolia" width="97.5%" />
 
 
 ## 📬 **Let's Connect!**  
